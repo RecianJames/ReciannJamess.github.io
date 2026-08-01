@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Letter ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Georgia, serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:url("richard2.jpg") no-repeat center center/cover;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.4);
+}
+
+.letter{
+    position:relative;
+    max-width:600px;
+    background:rgba(255,255,255,0.9);
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    z-index:1;
+}
+
+h1{
+    color:#e91e63;
+    margin-bottom:20px;
+}
+
+p{
+    color:#444;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.signature{
+    margin-top:30px;
+    font-size:22px;
+    color:#e91e63;
+    font-weight:bold;
+}
+
+.heart{
+    font-size:50px;
+    color:red;
+    animation:beat 1s infinite;
+    margin-bottom:15px;
+}
+
+@keyframes beat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+</style>
+
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<div class="letter">
+    <div class="heart">❤️</div>
+
+    <h1>My Dearest Love</h1>
+
+    <p>
+        Every day with you is a beautiful blessing. Your smile brightens
+        my darkest days, and your love fills my heart with happiness.
+        Thank you for being my strength, my peace, and my greatest adventure.
+        I promise to cherish you, support you, and love you more with each
+        passing day.
+    </p>
+
+    <div class="signature">
+        Forever Yours ❤️
+    </div>
+</div>
+
+</body>
+</html>
